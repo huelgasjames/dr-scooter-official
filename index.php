@@ -80,7 +80,8 @@ include("config/db.php");
         <div class="card shadow-sm h-100">
           <div class="card-body">
             <h5 class="card-title">⚙️ Repairs</h5>
-            <p class="card-text text=black">Complete scooter diagnostics, engine rebuilds, and servicing.</p>
+            <p class="card-text text-dark"> Complete scooter diagnostics, engine rebuilds, and servicing.</p>
+
           </div>
         </div>
       </div>
@@ -88,7 +89,7 @@ include("config/db.php");
         <div class="card shadow-sm h-100">
           <div class="card-body">
             <h5 class="card-title">🎨 Restorations</h5>
-            <p class="card-text text=black">Classic Vespa & Lambretta restoration to original or custom style.</p>
+            <p class="card-text text-dark">Classic Vespa & Lambretta restoration to original or custom style.</p>
           </div>
         </div>
       </div>
@@ -96,7 +97,7 @@ include("config/db.php");
         <div class="card shadow-sm h-100">
           <div class="card-body">
             <h5 class="card-title">🛵 Custom Builds</h5>
-            <p class="card-text text=black">Unique designs, modifications, and personalized scooter builds.</p>
+            <p class="card-text text-dark">Unique designs, modifications, and personalized scooter builds.</p>
           </div>
         </div>
       </div>
